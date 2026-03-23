@@ -1,2 +1,13 @@
-# StudyPlanner
-A student task management app that allows users to create tasks, set deadlines, organize assignments by subject, mark tasks as complete, and manage priorities. It helps students stay organized, track their progress, and focus on their coursework efficiently
+StudyPlanner
+A task management app for students.
+## Target Users
+Students managing coursework and deadlines.
+## Features
+- Create tasks with title, due date, and priority
+- View all tasks in a list
+- Mark tasks as complete
+- Filter tasks by subject
+- Set priority levels (ow / medium /high)
+## Tech Stack
+- Next.js (React framework)
+- Deployed on Vercel
