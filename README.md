@@ -11,3 +11,16 @@ Students managing coursework and deadlines.
 ## Tech Stack
 - Next.js (React framework)
 - Deployed on Vercel
+
+  ## User Stories
+1. ﻿﻿﻿As a student, / want to create tasks with a due date, so that I can track my assignments.
+2. ﻿﻿﻿As a student, I want to mark tasks as complete, so that I can see my progress.
+3. ﻿﻿﻿As a student, I want to filter tasks by subject, so that I can focus on one course at a time."
+4. ﻿﻿﻿As a student, I want to set priority levels, so that I know which tasks to work on first
+5. As a student, I want to see a list of all my tasks, so that I have an overview of my workload.
+6. As a student, I want to receive reminders for upcoming deadlines, so that I don’t forget important tasks
+   7.  As a student, I want to edit or update tasks, so that I can    adjust changes in my schedule
+8. As a student, I want to delete tasks, so that I can remove completed or unnecessary items
+9. As a student, I want to organize tasks by date, so that I can prioritize what to do next
+10. As a student, I want to view tasks in a calendar format, so that I can better plan my time
+
